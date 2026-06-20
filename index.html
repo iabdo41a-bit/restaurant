@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- ========== META & SEO ========== -->
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Furyia Restaurant 🔥 | طعم ملوش مثيل - أسرع أكل في مصر</title>
+    <meta name="description" content="Furyia Restaurant - أفضل تجربة أكل في مصر. برجر، بيتزا، دجاج مقلي، وأطباق جانبية بنكهات فريدة. اطلب الآن!" />
+    <meta name="keywords" content="Furyia, فريا, مطعم, برجر, بيتزا, دجاج, مصر, أكل, مطعم مصر" />
+    <meta name="author" content="Abdelrahman Farid" />
+    <meta name="theme-color" content="#0f0f0f" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Furyia Restaurant 🔥" />
+    <meta property="og:description" content="طعم ملوش مثيل. اطلب الآن!" />
+    <meta property="og:type" content="website" />
+
+    <!-- ========== FAVICON ========== -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E" />
+
+    <!-- ========== FONTS & ICONS ========== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- ========== STYLESHEET ========== -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- =========================================
+         LOADING SCREEN
+    ========================================== -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-flame">🔥</div>
+            <div class="loader-name">Furyia</div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill"></div>
+            </div>
+            <p class="loader-text">جاري تسخين الفرن...</p>
+        </div>
+    </div>
+
+    <!-- =========================================
+         NAVBAR
+    ========================================== -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                Furyia <span class="logo-flame">🔥</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                    <li><a href="#about" class="nav-link">عنا</a></li>
+                    <li><a href="#menu" class="nav-link">المنيو</a></li>
+                    <li><a href="#features" class="nav-link">مميزاتنا</a></li>
+                    <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
+                </ul>
+                <button class="cart-btn" id="cart-btn" aria-label="السلة">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+                <button class="nav-close" id="nav-close" aria-label="إغلاق">
+                    <i class="fas fa-times"></i>
+                </button>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-btn cart-btn-mobile" id="cart-btn-mobile" aria-label="السلة">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cart-count-mobile">0</span>
+                </button>
+                <button class="nav-toggle" id="nav-toggle" aria-label="فتح القائمة">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================
+         HERO SECTION
+    ========================================== -->
+    <section id="home" class="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="floating-food food-1">🍔</div>
+        <div class="floating-food food-2">🍕</div>
+        <div class="floating-food food-3">🍗</div>
+        <div class="floating-food food-4">🍟</div>
+        <div class="floating-food food-5">🥤</div>
+
+        <div class="hero-content" data-reveal="up">
+            <span class="hero-badge">🔥 منذ 2020 — الطعم الأصلي</span>
+            <h1 class="hero-title">
+                Welcome to <span class="text-flame">Furyia</span>
+            </h1>
+            <p class="hero-subtitle">
+                <span class="text-english">Best Food Experience Ever.</span>
+                المذاق السريع بأعلى معايير الجودة العصرية.
+            </p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">
+                    <i class="fas fa-utensils"></i> اطلب الآن
+                </a>
+                <a href="https://wa.me/201149326328" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> واتساب مباشر
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <strong>5000+</strong>
+                    <span>عميل سعيد</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <strong>30+</strong>
+                    <span>طبق على المنيو</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <strong>4.8★</strong>
+                    <span>تقييم العملاء</span>
+                </div>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-down" aria-label="اسحب لأسفل">
+            <span class="mouse"><span class="wheel"></span></span>
+        </a>
+    </section>
+
+    <!-- =========================================
+         ABOUT SECTION
+    ========================================== -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image" data-reveal="left">
+                    <div class="about-image-frame">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1200&auto=format&fit=crop"
+                             alt="Furyia Kitchen"
+                             onerror="this.style.background='linear-gradient(135deg, #ff2e2e, #ff8c00)'; this.style.minHeight='400px';" />
+                    </div>
+                    <div class="about-image-tag">
+                        <i class="fas fa-fire"></i>
+                        <div>
+                            <strong>5+</strong>
+                            <span>سنوات خبرة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text" data-reveal="right">
+                    <span class="section-tag">// قصتنا</span>
+                    <h2 class="section-title">من نحن <span class="text-flame">؟</span></h2>
+                    <p class="about-lead">
+                        Furyia هو أكثر من مطعم — <span class="text-flame">تجربة نار</span> بطعم أصيل ومكونات طازة كل يوم.
+                    </p>
+                    <p>
+                        من يوم ما فتحنا في <strong>2020</strong>، كنا بنقدم أحسن البرجر، البيتزا، والدجاج المقري
+                        بأسلوب عصري وسرعة خرافية. كل طبق بيطلع من المطبخ لازم يكون على أعلى مستوى.
+                    </p>
+                    <p>
+                        هدفنا إن كل عميل يطلع من عندنا وهو <strong>مبسوط</strong> — سواء بتطلب أوفر، تيك أواي،
+                        أو حتى دليفري لحد البيت.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-leaf"></i>
+                            <span>مكونات طازة يومياً</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-bolt"></i>
+                            <span>توصيل سريع</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-award"></i>
+                            <span>جودة مضمونة</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-heart"></i>
+                            <span>وصفة مميزة</span>
+                        </div>
+                    </div>
+
+                    <a href="#menu" class="btn btn-outline">
+                        <i class="fas fa-utensils"></i> شوف المنيو
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         FEATURES SECTION
+    ========================================== -->
+    <section id="features" class="features section">
+        <div class="container">
+            <div class="section-header" data-reveal="up">
+                <span class="section-tag">// ليه فريا؟</span>
+                <h2 class="section-title">اللي بيميزنا <span class="text-flame">عن غيرنا</span></h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card" data-reveal="up">
+                    <div class="feature-icon">
+                        <i class="fas fa-fire-burner"></i>
+                    </div>
+                    <h3>طبخ على النار</h3>
+                    <p>كل الأطباق بتتعمل على الفحم والنار الحقيقية عشان تاخد الطعم الأصيل.</p>
+                </div>
+
+                <div class="feature-card" data-reveal="up">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck-fast"></i>
+                    </div>
+                    <h3>دليفري سريع</h3>
+                    <p>بيوصلك لحد البيت في أقل من 30 دقيقة. سخن وطازه على باب بيتك.</p>
+                </div>
+
+                <div class="feature-card" data-reveal="up">
+                    <div class="feature-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>جودة عالية</h3>
+                    <p>بنستخدم أحسن المكونات الطبيعية الطازة يومياً بدون أي مواد حافظة.</p>
+                </div>
+
+                <div class="feature-card" data-reveal="up">
+                    <div class="feature-icon">
+                        <i class="fas fa-percent"></i>
+                    </div>
+                    <h3>عروض يومية</h3>
+                    <p>عروض وخصومات كل يوم على الأطباق المختلفة. تابعنا عشان متفوتكش حاجة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         MENU SECTION
+    ========================================== -->
+    <section id="menu" class="menu section">
+        <div class="container">
+            <div class="section-header" data-reveal="up">
+                <span class="section-tag">// اختار طبقك</span>
+                <h2 class="section-title">أطباقنا <span class="text-flame">المميزة</span></h2>
+                <p class="section-subtitle">من أحسن المكونات، بأيدي شيفات محترفين، وطعم مش هيتنسي.</p>
+            </div>
+
+            <!-- Menu Filters -->
+            <div class="menu-filters" data-reveal="up">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-th"></i> الكل
+                </button>
+                <button class="filter-btn" data-filter="burger">
+                    <i class="fas fa-burger"></i> برجر
+                </button>
+                <button class="filter-btn" data-filter="pizza">
+                    <i class="fas fa-pizza-slice"></i> بيتزا
+                </button>
+                <button class="filter-btn" data-filter="chicken">
+                    <i class="fas fa-drumstick-bite"></i> دجاج
+                </button>
+                <button class="filter-btn" data-filter="sides">
+                    <i class="fas fa-french-fries"></i> أطباق جانبية
+                </button>
+                <button class="filter-btn" data-filter="drinks">
+                    <i class="fas fa-glass-water"></i> مشروبات
+                </button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menu-grid">
+                <!-- Items rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         CONTACT SECTION
+    ========================================== -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header" data-reveal="up">
+                <span class="section-tag">// تواصل معنا</span>
+                <h2 class="section-title">عندك <span class="text-flame">سؤال أو طلب؟</span></h2>
+                <p class="section-subtitle">فريقنا جاهز يرد عليك في أي وقت. اختار الوسيلة اللي تريحك.</p>
+            </div>
+
+            <div class="contact-grid">
+                <a href="https://wa.me/201149326328" target="_blank" rel="noopener" class="contact-card whatsapp" data-reveal="up">
+                    <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                    <h3>واتساب (الأسرع)</h3>
+                    <p>+20 114 932 6328</p>
+                    <span class="contact-cta">
+                        <i class="fas fa-comment-dots"></i> ابعت رسالة
+                    </span>
+                </a>
+
+                <a href="https://www.facebook.com/100071206624489/" target="_blank" rel="noopener" class="contact-card facebook" data-reveal="up">
+                    <div class="contact-icon"><i class="fab fa-facebook-f"></i></div>
+                    <h3>فيسبوك</h3>
+                    <p>تابعنا للاحدث والعروض</p>
+                    <span class="contact-cta">
+                        <i class="fas fa-thumbs-up"></i> تابع الصفحة
+                    </span>
+                </a>
+
+                <a href="#" target="_blank" rel="noopener" class="contact-card linkedin" data-reveal="up">
+                    <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                    <h3>LinkedIn</h3>
+                    <p>تواصل مهني</p>
+                    <span class="contact-cta">
+                        <i class="fas fa-briefcase"></i> تواصل معنا
+                    </span>
+                </a>
+
+                <a href="https://github.com/iabdo41a-bit" target="_blank" rel="noopener" class="contact-card github" data-reveal="up">
+                    <div class="contact-icon"><i class="fab fa-github"></i></div>
+                    <h3>GitHub</h3>
+                    <p>شوف مشاريعنا التقنية</p>
+                    <span class="contact-cta">
+                        <i class="fas fa-code"></i> زور البروفايل
+                    </span>
+                </a>
+            </div>
+
+            <!-- Working Hours -->
+            <div class="working-hours" data-reveal="up">
+                <div class="hours-icon"><i class="fas fa-clock"></i></div>
+                <div class="hours-info">
+                    <h3>مواعيد العمل</h3>
+                    <p><strong>يومياً</strong> من <span class="text-flame">12:00 ظهراً</span> لـ <span class="text-flame">2:00 صباحاً</span></p>
+                    <p class="hours-note">الديليفري متاح طول اليوم 🚀</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        Furyia <span class="logo-flame">🔥</span>
+                    </a>
+                    <p>طعم ملوش مثيل — من 2020.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>لينكات سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#about">عنا</a></li>
+                        <li><a href="#menu">المنيو</a></li>
+                        <li><a href="#contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-social">
+                    <h4>تابعنا</h4>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/100071206624489/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://wa.me/201149326328" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/iabdo41a-bit" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">
+                    © <span id="year"></span> <strong>Furyia Restaurant</strong> — جميع الحقوق محفوظة.
+                </p>
+                <p class="developer-credit">
+                    <i class="fas fa-code"></i> Designed & Developed by
+                    <a href="https://github.com/iabdo41a-bit" target="_blank" rel="noopener">Abdelrahman Farid</a>
+                    <span class="text-flame">🔥</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================
+         ORDER MODAL
+    ========================================== -->
+    <div id="orderModal" class="modal" aria-hidden="true">
+        <div class="modal-overlay" data-close-modal></div>
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="close-modal" data-close-modal aria-label="إغلاق">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-image" id="modal-image"></div>
+            <h3 id="modal-title">اسم المنتج</h3>
+            <p class="modal-desc" id="modal-desc">وصف المنتج</p>
+            <p class="modal-price" id="modal-price">00 EGP</p>
+
+            <div class="qty-container">
+                <label for="quantity">الكمية:</label>
+                <div class="qty-controls">
+                    <button class="qty-btn" id="qty-minus" aria-label="نقص">−</button>
+                    <input type="number" id="quantity" value="1" min="1" max="99" />
+                    <button class="qty-btn" id="qty-plus" aria-label="زيادة">+</button>
+                </div>
+            </div>
+
+            <div class="modal-total">
+                <span>الإجمالي:</span>
+                <strong id="modal-total">0 EGP</strong>
+            </div>
+
+            <button class="btn btn-whatsapp btn-confirm" id="btn-confirm-order">
+                <i class="fab fa-whatsapp"></i> اطلب عبر واتساب 🚀
+            </button>
+        </div>
+    </div>
+
+    <!-- =========================================
+         CART SIDEBAR
+    ========================================== -->
+    <div id="cartSidebar" class="cart-sidebar" aria-hidden="true">
+        <div class="cart-overlay" data-close-cart></div>
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h3><i class="fas fa-shopping-cart"></i> سلتك</h3>
+                <button class="cart-close" data-close-cart aria-label="إغلاق السلة">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="cart-items" id="cart-items">
+                <!-- Cart items rendered here -->
+            </div>
+
+            <div class="cart-footer" id="cart-footer" style="display:none;">
+                <div class="cart-total">
+                    <span>الإجمالي:</span>
+                    <strong id="cart-total">0 EGP</strong>
+                </div>
+                <button class="btn btn-whatsapp btn-checkout" id="btn-checkout">
+                    <i class="fab fa-whatsapp"></i> اطلب عبر واتساب
+                </button>
+                <button class="btn btn-outline btn-clear" id="btn-clear-cart">
+                    <i class="fas fa-trash"></i> فضي السلة
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="back-to-top" aria-label="الرجوع للأعلى">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script src="script.js"></script>
+</body>
+</html>
